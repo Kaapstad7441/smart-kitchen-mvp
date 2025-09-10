@@ -1,0 +1,30 @@
+/* Minimal styles for the demo (keeps layout neat without requiring Tailwind build) */
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:#f3f4f6; color:#0f172a}
+nav{background:white; box-shadow:0 1px 3px rgba(0,0,0,0.06); padding:12px; display:flex; justify-content:space-between; align-items:center}
+button{cursor:pointer}
+.container{max-width:980px; margin:24px auto; padding:0 12px}
+.card{background:white; padding:16px; border-radius:12px; box-shadow:0 1px 3px rgba(0,0,0,0.06)}
+.grid{display:grid; gap:16px}
+.grid-cols-3{grid-template-columns:repeat(3,1fr)}
+.grid-cols-2{grid-template-columns:repeat(2,1fr)}
+.flex{display:flex}
+.items-center{align-items:center}
+.gap-2{gap:8px}
+.badge{font-size:12px; color:#64748b}
+.header-title{font-weight:700; font-size:20px}
+.small{font-size:13px; color:#475569}
+.input{width:100%; padding:8px; border-radius:8px; border:1px solid #e2e8f0}
+.p-2{padding:8px}
+.mt-3{margin-top:12px}
+.mt-4{margin-top:16px}
+.mt-6{margin-top:24px}
+.text-right{text-align:right}
+.footer{padding:12px; text-align:center; color:#94a3b8; font-size:13px; margin-top:24px}
+.tinder-area{display:flex; justify-content:center; align-items:center; min-height:380px}
+.tinder-card{width:320px; min-height:220px; border-radius:12px; background:linear-gradient(135deg,#fff,#f8fafc); display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(2,6,23,0.08); padding:20px; text-align:center}
+.controls{display:flex; justify-content:center; gap:12px; margin-top:12px}
+.like{background:#10b981; color:white; border:none; padding:10px 14px; border-radius:8px}
+.dislike{background:#ef4444; color:white; border:none; padding:10px 14px; border-radius:8px}
+.small-btn{background:#e2e8f0; border:none; padding:8px 10px; border-radius:8px}
+.list-item{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #eef2f7}
